@@ -1,0 +1,2 @@
+/* Conservative enhancement: avoid recoloring entire websites or damaging layouts. */
+html[data-sg26="on"] :focus-visible{outline-color:rgba(150,210,255,.9)!important;outline-offset:3px}

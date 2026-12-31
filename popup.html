@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Safari Glass 26</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<main class="panel">
+  <div class="topline"><span class="orb"></span><span>SAFARI GLASS <b>26</b></span></div>
+  <h1>Liquid Glass</h1>
+  <p class="sub">Стеклянный слой для веба.</p>
+  <label class="switch-row"><span>Эффекты на сайтах</span><input id="enabled" type="checkbox"><i></i></label>
+  <section class="control">
+    <div><label for="blur">Размытие</label><output id="blurValue">18 px</output></div>
+    <input id="blur" type="range" min="0" max="30" value="18">
+  </section>
+  <section class="control">
+    <div><label for="shine">Блики</label><output id="shineValue">55%</output></div>
+    <input id="shine" type="range" min="0" max="100" value="55">
+  </section>
+  <label class="switch-row"><span>Плавные анимации</span><input id="motion" type="checkbox" checked><i></i></label>
+  <button id="save">Сохранить настройки</button>
+  <p class="foot">Версия 1.0 · Работает на сайтах, где разрешено внедрение стилей</p>
+</main>
+<script src="popup.js"></script>
+</body></html>

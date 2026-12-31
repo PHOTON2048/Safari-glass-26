@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Safari Glass 26",
+  "version": "1.0.0",
+  "description": "Liquid Glass styling controls for supported websites.",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Safari Glass 26"
+  },
+  "options_page": "options.html",
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
