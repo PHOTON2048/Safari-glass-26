@@ -1,2 +1,2 @@
 # Safari-glass-26
-liquid glass for safari
+liquid glass for old safari
