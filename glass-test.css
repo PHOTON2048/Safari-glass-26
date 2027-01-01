@@ -1,0 +1,26 @@
+/* Safari Glass 26 — Liquid Glass test overlay */
+body::after {
+  content: "LIQUID GLASS · TEST";
+  position: fixed !important;
+  z-index: 2147483647 !important;
+  right: 16px !important;
+  bottom: 24px !important;
+  padding: 14px 18px !important;
+  color: #fff !important;
+  font: 600 13px/1.2 -apple-system, BlinkMacSystemFont, sans-serif !important;
+  letter-spacing: .04em !important;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, .75) !important;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, .35),
+    rgba(100, 150, 255, .16)
+  ) !important;
+  border: 1px solid rgba(255, 255, 255, .55) !important;
+  border-radius: 18px !important;
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, .2),
+    inset 0 1px 0 rgba(255, 255, 255, .65) !important;
+  -webkit-backdrop-filter: blur(18px) saturate(1.6) !important;
+  backdrop-filter: blur(18px) saturate(1.6) !important;
+  pointer-events: none !important;
+}
